@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#fffbeb"/>
+  <rect x="780" y="70" width="430" height="580" rx="28" fill="#1e3a8a"/>
+  <text x="820" y="180" fill="#fff" font-family="Georgia, serif" font-size="36">Versebell</text>
+  <text x="820" y="250" fill="#fff" font-family="Georgia, serif" font-size="22">Verses</text>
+  <circle cx="110" cy="210" r="12" fill="#1e3a8a"/><text x="150" y="218" fill="#0f172a" font-family="Georgia, serif" font-size="24">Verse 1 · 2026-12-02 · niv</text><circle cx="110" cy="310" r="12" fill="#1e3a8a"/><text x="150" y="318" fill="#0f172a" font-family="Georgia, serif" font-size="24">Verse 2 · 2026-12-03 · esv</text><circle cx="110" cy="410" r="12" fill="#1e3a8a"/><text x="150" y="418" fill="#0f172a" font-family="Georgia, serif" font-size="24">Verse 3 · 2026-12-04 · nab</text><circle cx="110" cy="510" r="12" fill="#1e3a8a"/><text x="150" y="518" fill="#0f172a" font-family="Georgia, serif" font-size="24">Verse 4 · 2026-12-05 · message</text>
+</svg>
